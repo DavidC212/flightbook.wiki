@@ -10,7 +10,7 @@ git clone https://github.com/DavidC212/flightbook.git
 
 cd flightbook
 
-composer update
+composer update **ou **composer install
 
 **Copier/Coller le fichier** .env.example **et le renommer en** .env
 

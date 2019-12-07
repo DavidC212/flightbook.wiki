@@ -6,7 +6,7 @@
 
 git init
 
-git clone https://github.com/TaniaGA01/easyRDV.git
+git clone https://github.com/DavidC212/flightbook.git
 
 cd easyRDV
 
